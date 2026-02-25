@@ -1,0 +1,1972 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Class 11 NCERT Computer Science MCQ</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            margin: 0;
+        }
+
+        .header {
+            background: #008CBA;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .navbar {
+            background: #333;
+            padding: 10px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar button {
+            background: #555;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            margin: 4px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-size: 12px;
+        }
+
+        .navbar button:hover {
+            background: #008CBA;
+        }
+
+        .chapter {
+            display: none;
+            padding: 20px;
+        }
+
+        .question-box {
+            background: white;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        .option {
+            margin: 8px 0;
+        }
+
+        .explanation {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        Class 11 NCERT Computer Science - MCQ Test
+    </div>
+
+    <div class="navbar">
+        <button onclick="showChapter('ch1')">Chapter 1</button>
+        <button onclick="showChapter('ch2')">Chapter 2</button>
+        <button onclick="showChapter('ch3')">Chapter 3</button>
+        <button onclick="showChapter('ch4')">Chapter 4</button>
+        <button onclick="showChapter('ch5')">Chapter 5</button>
+        <button onclick="showChapter('ch6')">Chapter 6</button>
+        <button onclick="showChapter('ch7')">Chapter 7</button>
+        <button onclick="showChapter('ch8')">Chapter 8</button>
+        <button onclick="showChapter('ch9')">Chapter 9</button>
+        <button onclick="showChapter('ch10')">Chapter 10</button>
+        <button onclick="showChapter('ch11')">Chapter 11</button>
+    </div>
+
+    <!-- ================= CHAPTER TEMPLATE ================= -->
+
+    <!-- Chapter 1 -->
+    <div id="ch1" class="chapter">
+        <h3>Chapter 1 - Computer System</h3>
+
+        <div class="question-box">
+            <p><b>Computer is a/an ______ device.</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Computer is an electronic device.')">
+                Electronic</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Correct answer is Electronic.')">
+                Mechanical</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Correct answer is Electronic.')">
+                Manual</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Correct answer is Electronic.')">
+                Electrostatic</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>A computer system consists of:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'A computer system works using both hardware (physical parts) and software (programs).')">
+                Only hardware</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'A computer system works using both hardware (physical parts) and software (programs).')">
+                Only software</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'A computer system works using both hardware (physical parts) and software (programs).')">
+                Hardware and software</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'A computer system works using both hardware (physical parts) and software (programs).')">
+                Internet only</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>The physical components of a computer are called:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Hardware includes keyboard, monitor, CPU, mouse, etc.')">
+                Software</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Hardware includes keyboard, monitor, CPU, mouse, etc.')">
+                Hardware</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Hardware includes keyboard, monitor, CPU, mouse, etc.')">
+                Firmware</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Hardware includes keyboard, monitor, CPU, mouse, etc.')">
+                Malware</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>CPU consists of:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'CPU has ALU (Arithmetic Logic Unit) and CU (Control Unit).')"> ALU
+                and CU</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'CPU has ALU (Arithmetic Logic Unit) and CU (Control Unit).')"> RAM
+                and ROM</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'CPU has ALU (Arithmetic Logic Unit) and CU (Control Unit).')">
+                Mouse and Keyboard</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'CPU has ALU (Arithmetic Logic Unit) and CU (Control Unit).')">
+                Scanner and Printer</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Which of the following is a volatile memory?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'RAM')"> ROM</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'RAM')"> Hard Disk</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'RAM')"> RAM</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'RAM')"> CD</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>1 Kilobyte equals:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Computer is an electronic device.')"> 1000 bytes</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Correct answer is Electronic.')">
+                1024 bytes</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Correct answer is Electronic.')">
+                100 bytes</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Correct answer is Electronic.')"> 8
+                bytes</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Which number system uses only 0 and 1?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Binary')"> Decimal</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Binary')"> Binary</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Binary')"> Octal</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Binary')"> Hexadecimal</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>The full form of ALU is:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Arithmetic Logic Unit')"> Arithmetic
+                Logic Unit</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Arithmetic Logic Unit')"> Array
+                Logic Unit</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Arithmetic Logic Unit')"> Arithmetic
+                Linear Unit</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Arithmetic Logic Unit')"> Automatic
+                Logic Unit</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Which device is used to provide hard copy?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Printer')"> Monitor</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Printer')"> Printer</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Printer')"> Scanner</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Printer')"> Speaker</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Which of the following is an input device?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Keyboard')"> Plotter</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Keyboard')"> Keyboard</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Keyboard')"> Speaker</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Keyboard')"> Monitor</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Which memory is non-volatile?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ROM')"> RAM</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ROM')"> Cache</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'ROM')"> ROM</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ROM')"> Register</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Octal number system has base:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'8')"> 2</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'8')"> 8</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'8')"> 10</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'8')"> 16</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Example of system software:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Windows')"> MS Word</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Windows')"> Python</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Windows')"> Windows</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Windows')"> Excel</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Which unit performs calculations?</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'ALU (Arithmetic Logic Unit) performs arithmetic and logical operations.')">
+                CU</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'ALU (Arithmetic Logic Unit) performs arithmetic and logical operations.')">
+                ALU</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'ALU (Arithmetic Logic Unit) performs arithmetic and logical operations.')">
+                RAM</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'ALU (Arithmetic Logic Unit) performs arithmetic and logical operations.')">
+                ROM</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Which unit controls all operations?</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Control Unit (CU) directs all activities.')"> ALU</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Control Unit (CU) directs all activities.')"> CU</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Control Unit (CU) directs all activities.')"> RAM</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Control Unit (CU) directs all activities.')"> Hard Disk</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Which is an output device?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Monitor displays output.')">
+                Mouse</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Monitor displays output.')">
+                Scanner</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Monitor displays output.')">
+                Monitor</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Monitor displays output.')">
+                Keyboard</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>ROM is:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'ROM stores permanent instructions.')"> Volatile</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'ROM stores permanent instructions.')"> Temporary</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'ROM stores permanent instructions.')"> Permanent</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'ROM stores permanent instructions.')"> Input device</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>1 Byte =</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'1 byte equals 8 bits.')"> 4
+                bits</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'1 byte equals 8 bits.')"> 8
+                bits</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'1 byte equals 8 bits.')"> 16
+                bits</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'1 byte equals 8 bits.')"> 2
+                bits</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Example of secondary memory:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Hard disk stores data permanently.')"> RAM</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Hard disk stores data permanently.')"> ROM</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Hard disk stores data permanently.')"> Hard Disk</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Hard disk stores data permanently.')"> Cache</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>IPO cycle stands for:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Computer works on Input → Process → Output cycle.')">
+                Input-Process-Output</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Computer works on Input → Process → Output cycle.')">
+                Input-Program-Output</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Computer works on Input → Process → Output cycle.')">
+                Internal-Process-Output</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Computer works on Input → Process → Output cycle.')">
+                Input-Print-Output</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>The smallest unit of data is:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Bit is the smallest unit (0 or 1).')"> Byte</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Bit is the smallest unit (0 or 1).')"> Bit</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Bit is the smallest unit (0 or 1).')"> KB</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Bit is the smallest unit (0 or 1).')"> MB</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Which device is used to print output?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Printer produces hard copy.')">
+                Monitor</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Printer produces hard copy.')">
+                Printer</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Printer produces hard copy.')">
+                Mouse</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Printer produces hard copy.')">
+                Scanner</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Which is not an input device?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Speaker is output device.')">
+                Keyboard</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Speaker is output device.')">
+                Mouse</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Speaker is output device.')">
+                Scanner</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Speaker is output device.')">
+                Speaker</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Which memory is fastest?</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Cache memory is the fastest memory.')"> Hard Disk</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Cache memory is the fastest memory.')"> RAM</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Cache memory is the fastest memory.')"> Cache</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Cache memory is the fastest memory.')"> CD</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Full form of ROM:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Read Only Memory')"> Random Output
+                Memory</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Read Only Memory')"> Read Only
+                Memory</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Read Only Memory')"> Run Only
+                Memory</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Read Only Memory')"> Read Open
+                Memory</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>ASCII stands for:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'ASCII stands for American Standard Code for Information Interchange. It is a character')">
+                American Standard Code for Information Interchange</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'ASCII stands for American Standard Code for Information Interchange. It is a character')">
+                Advanced System Code for Internet Integration</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'ASCII stands for American Standard Code for Information Interchange. It is a character')">
+                Automated Standard Communication Interface</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'ASCII stands for American Standard Code for Information Interchange. It is a character')">
+                American Scientific Code for Information Interchange</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>ASCII is used to represent:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'ASCII represents letters (A–Z, a–z), digits (0–9), punctuation marks, and control characters.')">
+                Images</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'ASCII represents letters (A–Z, a–z), digits (0–9), punctuation marks, and control characters.')">
+                Characters and symbols</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'ASCII represents letters (A–Z, a–z), digits (0–9), punctuation marks, and control characters.')">
+                Videos</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'ASCII represents letters (A–Z, a–z), digits (0–9), punctuation marks, and control characters.')">
+                Hardware components</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Standard ASCII uses how many bits?</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Standard ASCII uses 7 bits to represent 128 different characters (0–127).')">
+                6 bits</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Standard ASCII uses 7 bits to represent 128 different characters (0–127).')">
+                7 bits</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Standard ASCII uses 7 bits to represent 128 different characters (0–127).')">
+                8 bits</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Standard ASCII uses 7 bits to represent 128 different characters (0–127).')">
+                16 bits</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>How many characters can be represented in standard ASCII?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'128')"> 64</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'128')"> 128</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'128')"> 256</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'128')"> 512</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>The ASCII value of capital letter ‘A’ is:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'65')"> 60</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'65')"> 62</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'65')"> 65</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'65')"> 97</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Binary code of 65</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'1000001')"> 1000001</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'1000001')"> 10010100</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'1000001')"> 1010101</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'1000001')"> 8 bytes</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>ISCII stands for:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'ISCII stands for Indian Script Code for Information Interchange. It was developed to represent')">
+                Indian Standard Code for Internet Information</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'ISCII stands for Indian Script Code for Information Interchange. It was developed to represent')">
+                Indian Script Code for Information Interchange</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'ISCII stands for Indian Script Code for Information Interchange. It was developed to represent')">
+                International Script Code for Indian Information</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'ISCII stands for Indian Script Code for Information Interchange. It was developed to represent')">
+                Indian System Code for Internal Information</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Data is transferred between computer components using:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Bus')"> Ports</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Bus')"> Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Bus')"> Registers</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Bus')"> Cache</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Which bus is used to transfer actual data?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Data Bus')"> Control Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Data Bus')"> Address Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Data Bus')"> Data Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Data Bus')"> System Bus</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Which bus transfers memory addresses from CPU to main memory?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Address Bus')"> Data Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Address Bus')"> Address
+                Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Address Bus')"> Control
+                Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Address Bus')"> Expansion
+                Bus</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Which bus carries control signals?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Control Bus')"> Data Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Control Bus')"> Address
+                Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Control Bus')"> Control
+                Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Control Bus')"> Memory Bus</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Data Bus is:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Bidirectional')">
+                Unidirectional</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Bidirectional')">
+                Bidirectional</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Bidirectional')">
+                Multidirectional</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Bidirectional')"> None of
+                these</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Address Bus is:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Unidirectional')">
+                Bidirectional</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Unidirectional')">
+                Unidirectional</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Unidirectional')">
+                Circular</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Unidirectional')"> Wireless</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Control Bus is:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Unidirectional')">
+                Bidirectional</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Unidirectional')">
+                Optical</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Unidirectional')">
+                Unidirectional</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Unidirectional')"> Parallel
+                only</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>The combination of Data Bus, Address Bus, and Control Bus is called:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'System Bus')"> Memory
+                Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'System Bus')"> System Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'System Bus')"> Control
+                Unit</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'System Bus')"> Processor Bus</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Before processing, data must be placed in:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Main Memory')"> Secondary
+                Memory</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Main Memory')"> Cache</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Main Memory')"> CPU</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Main Memory')"> Main Memory</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>The hardware that manages the flow of data into and out of main memory is:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Memory Controller')">
+                ALU</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Memory Controller')"> CU</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Memory Controller')"> Memory
+                Controller</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Memory Controller')">
+                Register</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>A CPU implemented on a single microchip is called:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Microprocessor')">
+                Microcomputer</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Microprocessor')">
+                Microcontroller</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Microprocessor')">
+                Microprocessor</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Microprocessor')">
+                Minicomputer</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Nowadays, almost all CPUs are:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Microprocessors')"> Vacuum
+                tubes</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Microprocessors')">
+                Microprocessors</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Microprocessors')"> Analog
+                devices</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Microprocessors')">
+                Transistors</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>A microprocessor is built over an:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Integrated Circuit')"> Optical
+                circuit</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Integrated Circuit')"> Integrated
+                Circuit</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Integrated Circuit')"> Magnetic
+                disk</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Integrated Circuit')"> Vacuum
+                tube</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Microprocessors contain millions of:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Components like transistors')">
+                Wires</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Components like transistors')">
+                Chips</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Components like transistors')">
+                Components like transistors</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Components like transistors')"> Hard
+                disks</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>First generation microprocessors were introduced in:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'1971-73')"> 1960-65</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'1971-73')"> 1971-73</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'1971-73')"> 1981-85</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'1971-73')"> 1995-2000</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>The word size of third generation microprocessors was:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'16 bit')"> 4 bit</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'16 bit')"> 8 bit</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'16 bit')"> 16 bit</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'16 bit')"> 32 bit</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Fourth generation microprocessors had word size of:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'32 bit')"> 16 bit</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'32 bit')"> 8 bit</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'32 bit')"> 64 bit</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'32 bit')"> 32 bit</label>
+            <div class="explanation"></div>
+        </div>
+
+        <div class="question-box">
+            <p><b>Fifth generation microprocessors generally have word size of:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'64 bit')"> 8 bit</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'64 bit')"> 16 bit</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'64 bit')"> 32 bit</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'64 bit')"> 64 bit</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Which of the following is an example of a first generation microprocessor?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Intel 8080')"> Pentium</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Intel 8080')"> Intel
+                80386</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Intel 8080')"> Intel 8080</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Intel 8080')"> Xeon</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Pentium, Celeron, and Xeon belong to which generation?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Fifth')"> First</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Fifth')"> Second</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Fifth')"> Fourth</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Fifth')"> Fifth</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>CPU specifies the memory location to read or write using:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Address Bus')"> Address
+                Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Address Bus')"> Data Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Address Bus')"> Control
+                Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Address Bus')"> Register</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>During a write operation, data is placed on the data bus by:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'CPU')"> Memory
+                Controller</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'CPU')"> Hard Disk</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'CPU')"> CPU</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'CPU')"> ALU</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>During a read operation, data is placed on the data bus by:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Memory Controller')">
+                CPU</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Memory Controller')"> Memory
+                Controller</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Memory Controller')"> Input
+                Device</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Memory Controller')"> Control
+                Unit</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Which bus is bidirectional because CPU both reads and writes data?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Data Bus')"> Address Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Data Bus')"> Control Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Data Bus')"> Data Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Data Bus')"> Expansion Bus</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>The CPU interacts directly with:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Main Memory')"> Secondary
+                Memory</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Main Memory')"> Main
+                Memory</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Main Memory')"> USB Port</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Main Memory')"> CD/DVD</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Data from hard disk must first be loaded into ______ before processing.</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Main Memory')"> ROM</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Main Memory')"> Cache</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Main Memory')"> Main
+                Memory</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Main Memory')"> Pen Drive</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>The signal specifying read or write operation is sent through:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Control Bus')"> Data Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Control Bus')"> Address
+                Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Control Bus')"> Control
+                Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Control Bus')"> Memory Bus</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Which of the following is NOT a type of bus?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Storage Bus')"> Data Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Storage Bus')"> Address
+                Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Storage Bus')"> Control
+                Bus</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Storage Bus')"> Storage Bus</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Early CPUs occupied:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'A large room or multiple cabinets')"> A small chip</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'A large room or multiple cabinets')"> A single cabinet</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'A large room or multiple cabinets')">
+                A large room or multiple cabinets</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'A large room or multiple cabinets')"> A pen drive</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>A microprocessor performs:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Data processing and arithmetic/logical operations')"> Only
+                arithmetic operations</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Data processing and arithmetic/logical operations')"> Only logical
+                operations</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Data processing and arithmetic/logical operations')"> Data
+                processing and arithmetic/logical operations</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Data processing and arithmetic/logical operations')"> Only
+                storage</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>The first generation microprocessors used ______ technology.</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'LSI')"> LSI</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'LSI')"> SLSI</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'LSI')"> VLSI</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'LSI')"> ULSI</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Third generation microprocessors were based on:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'VLSI')"> LSI</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'VLSI')"> VLSI</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'VLSI')"> SLSI</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'VLSI')"> Vacuum tubes</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Fifth generation microprocessors use:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'4 GB')"> 16 MB</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'4 GB')"> 1 MB</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'4 GB')"> 4 GB</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'4 GB')"> 64 GB</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Maximum memory size of fifth generation microprocessors is approximately:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'64 GB')"> 4 GB</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'64 GB')"> 64 MB</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'64 GB')"> 16 GB</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'64 GB')"> 1 MB</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Which generation introduced 16-bit processors?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Third')"> First</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Third')"> Second</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Third')"> Fifth</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Third')"> Third</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Multicore processors became common in which generation?</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Fifth')"> First</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Fifth')"> Third</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Fifth')"> Fourth</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Fifth')"> Fifth</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Intel 80386 belongs to:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Fourth generation')"> Fourth
+                generation</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Fourth generation')"> Second
+                generation</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Fourth generation')"> Third
+                generation</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Fourth generation')"> First
+                generation</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Motorola 6800 is an example of:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'First generation microprocessor')">
+                First generation
+                microprocessor</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'First generation microprocessor')">
+                Third generation
+                microprocessor</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'First generation microprocessor')">
+                Fourth generation
+                microprocessor</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'First generation microprocessor')">
+                Fifth generation
+                microprocessor</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Clock speed of modern fifth generation microprocessors can reach up to:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'3–4 GHz')"> 200 KHz</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'3–4 GHz')"> 6 MHz</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'3–4 GHz')"> 133 MHz</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'3–4 GHz')"> 3–4 GHz</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Word size refers to:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Word size is the maximum number of bits a microprocessor can process at a time.')">Memory
+                capacity</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Word size is the maximum number of bits a microprocessor can process at a time.')">Number
+                of bits processed at a time</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Word size is the maximum number of bits a microprocessor can process at a time.')">Clock
+                speed</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Word size is the maximum number of bits a microprocessor can process at a time.')">Number
+                of cores</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Earlier, the maximum word size was:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'NCERT states earlier a word was of 8 bits as it was the maximum limit at that time.')">8
+                bits</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'NCERT states earlier a word was of 8 bits as it was the maximum limit at that time.')">4
+                bits</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'NCERT states earlier a word was of 8 bits as it was the maximum limit at that time.')">16
+                bits</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'NCERT states earlier a word was of 8 bits as it was the maximum limit at that time.')">32
+                bits</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>At present, the minimum word size is:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Currently, the minimum word size is 16 bits.')">8 bits</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Currently, the minimum word size is 16 bits.')">16 bits</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Currently, the minimum word size is 16 bits.')">32 bits</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Currently, the minimum word size is 16 bits.')">64 bits</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>The maximum word size available today is:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'NCERT clearly mentions maximum word size is 64 bits.')">32
+                bits</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'NCERT clearly mentions maximum word size is 64 bits.')">64
+                bits</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'NCERT clearly mentions maximum word size is 64 bits.')">128
+                bits</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'NCERT clearly mentions maximum word size is 64 bits.')">256
+                bits</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Word size is measured in:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Word size represents number of bits processed at one time.')">Bytes</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Word size represents number of bits processed at one time.')">MB</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Word size represents number of bits processed at one time.')">Hertz</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Word size represents number of bits processed at one time.')">Bits</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Memory size depends upon:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Word size')">Word size</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Word size')">Number of
+                cores</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Word size')">Printer
+                Speed</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Word size')">Clock Speed</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Initially, RAM was small because:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Smaller word size limited memory capacity to around 4MB.')">Clock
+                speed
+                was high</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Smaller word size limited memory capacity to around 4MB.')">Word
+                size
+                was 4/8 bits</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Smaller word size limited memory capacity to around 4MB.')">Cores
+                were
+                many</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Smaller word size limited memory capacity to around 4MB.')">Technology
+                was fast</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Early RAM size was about:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'NCERT mentions RAM was very small (4MB).')">4MB</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'NCERT mentions RAM was very small (4MB).')">4GB</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'NCERT mentions RAM was very small (4MB).')">16MB</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'NCERT mentions RAM was very small (4MB).')">16GB</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>With 64-bit word size, RAM can go up to:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'64-bit processors make it feasible to use RAM up to 16 Exabytes.')">16GB</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'64-bit processors make it feasible to use RAM up to 16 Exabytes.')">16TB</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'64-bit processors make it feasible to use RAM up to 16 Exabytes.')">16
+                Exabytes</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'64-bit processors make it feasible to use RAM up to 16 Exabytes.')">4MB</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>EB stands for:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'EB is the abbreviation for Exabyte.')">Extended Byte</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'EB is the abbreviation for Exabyte.')">Exa Byte</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'EB is the abbreviation for Exabyte.')">Extra Bit</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'EB is the abbreviation for Exabyte.')">Electronic Byte</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>EB stands for:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'EB is the abbreviation for Exabyte.')">Extended Byte</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'EB is the abbreviation for Exabyte.')">Exa Byte</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'EB is the abbreviation for Exabyte.')">Extra Bit</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'EB is the abbreviation for Exabyte.')">Electronic Byte</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Clock speed is:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Clock speed means number of pulses generated per second by internal clock.')">Memory
+                size</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Clock speed means number of pulses generated per second by internal clock.')">Storage
+                capacity</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Clock speed means number of pulses generated per second by internal clock.')">Core
+                number</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Clock speed means number of pulses generated per second by internal clock.')">Number
+                of pulses generated per second</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>The internal clock generates:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'The internal clock generates pulses (signals) at regular intervals.')">Heat</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'The internal clock generates pulses (signals) at regular intervals.')">Pulses</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'The internal clock generates pulses (signals) at regular intervals.')">Voltage</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'The internal clock generates pulses (signals) at regular intervals.')">Programs</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Clock speed indicates:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Clock speed shows how fast instructions are executed.')">Memory
+                size</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Clock speed shows how fast instructions are executed.')">Screen
+                resolution</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Clock speed shows how fast instructions are executed.')">Storage
+                type</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Clock speed shows how fast instructions are executed.')">Execution
+                speed
+                of instructions</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Earlier clock speed was measured in:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Initially, clock speed was measured in Hertz and Kilohertz.')">GHz</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Initially, clock speed was measured in Hertz and Kilohertz.')">MHz</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Initially, clock speed was measured in Hertz and Kilohertz.')">Hz
+                and
+                kHz</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Initially, clock speed was measured in Hertz and Kilohertz.')">TB</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Modern clock speed is measured in:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Now clock speed is measured in Gigahertz (billions of pulses/sec).')">Hz</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Now clock speed is measured in Gigahertz (billions of pulses/sec).')">kHz</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Now clock speed is measured in Gigahertz (billions of pulses/sec).')">MHz</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Now clock speed is measured in Gigahertz (billions of pulses/sec).')">GHz</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>1 GHz equals:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Giga means billion.')">1 million
+                pulses/sec</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Giga means billion.')">1 thousand
+                pulses/sec</label><br>
+
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Giga means billion.')">1 billion
+                pulses/sec</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Giga means billion.')">100
+                pulses/sec</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Core is:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Core is the basic computation unit of CPU.')">Memory
+                unit</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Core is the basic computation unit of CPU.')">Computation unit of
+                CPU</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Core is the basic computation unit of CPU.')">Storage
+                device</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Core is the basic computation unit of CPU.')">Input unit</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Earlier processors had:</b></p>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Earlier processors had only one computation unit.')">Two
+                cores</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Earlier processors had only one computation unit.')">Four
+                cores</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Earlier processors had only one computation unit.')">Eight
+                cores</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Earlier processors had only one computation unit.')">One
+                core</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Dual-core processor has:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Dual means two.')">1
+                core</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Dual means two.')">2
+                cores</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Dual means two.')">4
+                cores</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Dual means two.')">8 cores</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Quad-core processor contains:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Quad means four.')">2
+                cores</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Quad means four.')">3
+                cores</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Quad means four.')">4
+                cores</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Quad means four.')">8 cores</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Octa-core processor contains:</b></p>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Octa means eight.')">4
+                cores</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Octa means eight.')">6
+                cores</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Octa means eight.')">8
+                cores</label><br>
+            <label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Octa means eight.')">10
+                cores</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Multicore processors help in:</b></p>
+            <label> <input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Multicore processors enable multitasking.')">Increasing monitor
+                size</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Multicore processors enable multitasking.')">Executing multiple
+                tasks</label><br>
+            <label> <input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Multicore processors enable multitasking.')">Reducing
+                RAM</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Multicore processors enable multitasking.')">Slowing system</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>More cores result in:</b></p>
+            <label> <input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'More cores improve overall system performance.')">Decreased
+                performance</label><br>
+            <label> <input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'More cores improve overall system performance.')">Increased system
+                performance</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'More cores improve overall system performance.')">Lower
+                speed</label><br>
+            <label> <input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'More cores improve overall system performance.')">Less
+                processing</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Which specification defines number of bits processed at a time?</b></p>
+            <label> <input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Word size defines processing capacity per operation.')">Clock
+                speed</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Word size defines processing capacity per operation.')">Word
+                size</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,true,'Word size defines processing capacity per operation.')">Core</label><br>
+            <label><input type="radio" name="c1q1"
+                    onclick="checkAnswer(this,false,'Word size defines processing capacity per operation.')">RAM</label>
+            <div class="explanation"></div>
+        </div>
+    </div>
+    <!-- Chapter 2 -->
+    <div id="ch2" class="chapter">
+        <h3>Chapter 2 - Python Basics</h3>
+
+        <div class="question-box">
+            <p><b>Python is a ______ language.</b></p>
+            <label><input type="radio" name="c2q1" onclick="checkAnswer(this,true,'Python is High Level language.')">
+                High Level</label><br>
+            <label><input type="radio" name="c2q1" onclick="checkAnswer(this,false,'Correct answer is High Level.')">
+                Low Level</label><br>
+            <label><input type="radio" name="c2q1" onclick="checkAnswer(this,false,'Correct answer is High Level.')">
+                Machine</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Correct answer is High Level.')">c++</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>A computer understands which language?</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Computers understand only binary language (0s and 1s).')">
+                English</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Computers understand only binary language (0s and 1s).')">
+                Hindi</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Computers understand only binary language (0s and 1s).')">
+                Binary</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Computers understand only binary language (0s and 1s).')">Decimal</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Binary language consists of:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Binary system has only two digits: 0 and 1.')">0–9</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Binary system has only two digits: 0 and 1.')">1–10</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Binary system has only two digits: 0 and 1.')">A–Z</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Binary system has only two digits: 0 and 1.')">0 and 1</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>When a key is pressed on a keyboard, it is converted into:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Both A and B,First mapped to a code value (decimal/hex), then converted to binary.')">Decimal code</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Both A and B,First mapped to a code value (decimal/hex), then converted to binary.')">Binary code</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Both A and B,First mapped to a code value (decimal/hex), then converted to binary.')">Both A and B</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Both A and B,First mapped to a code value (decimal/hex), then converted to binary.')">None</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>The decimal code for letter ‘C’ is:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'In standard encoding (ASCII), ‘C’ = 67.')">64</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'In standard encoding (ASCII), ‘C’ = 67.')">65</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'In standard encoding (ASCII), ‘C’ = 67.')">66</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'In standard encoding (ASCII), ‘C’ = 67.')">67</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Encoding means:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Encoding converts data into equivalent coded form.')">Deleting data</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Encoding converts data into equivalent coded form.')">Converting data into coded form</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Encoding converts data into equivalent coded form.')">Printing data</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Encoding converts data into equivalent coded form.')">Storing data</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Cipher means:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Cipher is coded/encrypted form of data.')">Plain text</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Cipher is coded/encrypted form of data.')">Binary number</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Cipher is coded/encrypted form of data.')">Keyboard</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Cipher is coded/encrypted form of data.')">Coded form</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Encryption means:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Encryption converts readable data into coded form.')">Decoding</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Encryption converts readable data into coded form.')">Converting to cipher</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Encryption converts readable data into coded form.')">Printing</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Encryption converts readable data into coded form.')">Copying</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Decryption means:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Decryption returns coded data to original content.')">Converting cipher to original data</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Decryption returns coded data to original content.')">Encoding</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Decryption returns coded data to original content.')">Deleting</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Decryption returns coded data to original content.')">Saving</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>The hexadecimal code of ‘अ’ is:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Hindi letter ‘अ’ is mapped to hex value 0905 in Unicode.')">0904</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Hindi letter ‘अ’ is mapped to hex value 0905 in Unicode.')">0905</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Hindi letter ‘अ’ is mapped to hex value 0905 in Unicode.')">0906</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Hindi letter ‘अ’ is mapped to hex value 0905 in Unicode.')">0950</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Why is code 65 used for ‘A’?</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'International Standard,Standard encoding schemes assign fixed values.')">Randomly chosen</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'International Standard,Standard encoding schemes assign fixed values.')">International standard</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'International Standard,Standard encoding schemes assign fixed values.')">Manufacturer choice</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'International Standard,Standard encoding schemes assign fixed values.')">User choice</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Encoding schemes ensure:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Same code across systems')">Different codes on different computers</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Same code across systems')">Same code across systems</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Same code across systems')">No coding</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Same code across systems')">Manual conversion</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>A well-known encoding scheme is:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'ASCII is a standard character encoding scheme.')">HTTP</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'ASCII is a standard character encoding scheme.')">TCP</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'ASCII is a standard character encoding scheme.')">RAM</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'ASCII is a standard character encoding scheme.')">ASCII</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>UNICODE is used to:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Unicode supports global languages.')">Store numbers only</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Unicode supports global languages.')">Represent characters of multiple languages</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Unicode supports global languages.')">Delete files</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Unicode supports global languages.')">Compress data</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Binary number system has base:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Binary is base 2')">2</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Binary is base 2')">8</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Binary is base 2')">10</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Binary is base 2')">16</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Decimal number system has base:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Decimal is base 10.')">2</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Decimal is base 10.')">8</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Decimal is base 10.')">10</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Decimal is base 10.')">16</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Octal number system has base:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Octal is base 8.')">2</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Octal is base 8.')">8</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Octal is base 8.')">10</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Octal is base 8.')">16</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Hexadecimal number system has base:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Hexadecimal is base 16.')">2</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Hexadecimal is base 16.')">8</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Hexadecimal is base 16.')">10</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Hexadecimal is base 16.')">16</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Hexadecimal digits include:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Hex uses 0–9 and A–F.')">0–9</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Hex uses 0–9 and A–F.')">A–F</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Hex uses 0–9 and A–F.')">Both A and B</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Hex uses 0–9 and A–F.')">Only A</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Decimal 10 in binary is:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'10 = 1010 in binary.')">1010</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'10 = 1010 in binary.')">1001</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'10 = 1010 in binary.')">1100</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'10 = 1010 in binary.')">1110</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Binary 1010 in decimal is:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'1×8 + 0×4 +1×2 +0×1 = 10.')">8</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'1×8 + 0×4 +1×2 +0×1 = 10.')">11</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'1×8 + 0×4 +1×2 +0×1 = 10.')">15</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'1×8 + 0×4 +1×2 +0×1 = 10.')">10</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Decimal 15 in hexadecimal is:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'15 = F in hex.')">15</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'15 = F in hex.')">12</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'15 = F in hex.')">10</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'15 = F in hex.')">9</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Binary equivalent of hex A is:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'A (10) = 1010.')">1010</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'A (10) = 1010.')">1001</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'A (10) = 1010.')">1111</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'A (10) = 1010.')">1100</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Which number system is most suitable for computers?</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Computers use binary internally.')">Decimal</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Computers use binary internally.')">Binary</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Computers use binary internally.')">Octal</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Computers use binary internally.')">Roman</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Keyboard input is an example of:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'B')">Output</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'B')">Input</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'B')">Storage</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'B')">Processing</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Binary equivalent of hex 0905 starts with:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'0 in hex = 0000 in binary.')">0000</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'0 in hex = 0000 in binary.')">1111</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'0 in hex = 0000 in binary.')">1010</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'0 in hex = 0000 in binary.')">0101</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Unicode is preferred because:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'B')">It supports only English</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'B')">It supports multiple languages</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'B')">It uses only decimal</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'B')">It deletes data</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Encoding ensures:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'D')">Data security</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'D')">Standard representation</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'D')">Uniform interpretation</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'D')">Both B and C</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>ASCII uses how many bits (standard)?</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'A')">7</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'A')">8</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'A')">16</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'A')">32</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Extended ASCII uses:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'B')">7 bits</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'B')">8 bits</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'B')">16 bits</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'B')">32 bits</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Unicode typically uses:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'B')">8 bits</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'B')">16 bits or more</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'B')">4 bits</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'B')">2 bits</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Binary of decimal 1 is:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'1')">0</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'1')">1</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'1')">10</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'1')">11</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>The base of a number system is also called:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Radix')">Radix</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Radix')">Digit</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Radix')">Code</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Radix')">Cipher</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Maximum digit in octal system is:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'7')">7</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'7')">8</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'7')">9</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'7')">6</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Maximum digit in decimal system is:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'9')">8</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'9')">9</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'9')">10</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'9')">7</label>
+            <div class="explanation"></div>
+        </div>
+          <div class="question-box">
+            <p><b>Maximum digit in hexadecimal is:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'F')">8</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'F')">9</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'F')">E</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'F')">F</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Decimal 255 in binary is:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'11111111')">11111111</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'11111111')">11110000</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'11111111')">10101010</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'11111111')">11001100</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>Encoding of characters ensures:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Same interpretation worldwide')">Different interpretation</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Same interpretation worldwide')">No standard</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Same interpretation worldwide')">Manual decoding</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Same interpretation worldwide')">Same interpretation worldwide</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>The process opposite to encoding is:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Decryption')">Encryption</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Decryption')">Decryption</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Decryption')">Conversion</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Decryption')">Mapping</label>
+            <div class="explanation"></div>
+        </div>
+         <div class="question-box">
+            <p><b>The value 0905 is represented in which system?</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Hexadecimal')">Decimal</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Hexadecimal')">Binary</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Hexadecimal')">Hexadecimal</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Hexadecimal')">Octal</label>
+            <div class="explanation"></div>
+        </div>
+        <div class="question-box">
+            <p><b>Binary of hex F is:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'1111')">1111</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'1111')">1010</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'1111')">1100</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'1111')">1001</label>
+            <div class="explanation"></div>
+        </div>
+           <div class="question-box">
+            <p><b>The smallest binary number is:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'0')">0</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'0')">1</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'0')">10</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'0')">11</label>
+            <div class="explanation"></div>
+        </div>
+            <div class="question-box">
+            <p><b>Each hexadecimal digit equals how many binary bits?</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'1 hex digit = 4 binary bits.')">2</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'1 hex digit = 4 binary bits.')">3</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'1 hex digit = 4 binary bits.')">4</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'1 hex digit = 4 binary bits.')">8</label>
+            <div class="explanation"></div>
+        </div>
+            <div class="question-box">
+            <p><b>Standard encoding avoids:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Confusion')">Accuracy</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Confusion')">Standardization</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Confusion')">Uniformity</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Confusion')">Confusion</label>
+            <div class="explanation"></div>
+        </div>
+           <div class="question-box">
+            <p><b>Computers use encoding mainly to:</b></p>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Understand human input')">Play games</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Understand human input')">Delete files</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,true,'Understand human input')">Understand human input</label><br>
+            <label><input type="radio" name="c2q1"
+                    onclick="checkAnswer(this,false,'Understand human input')">Print documents</label>
+            <div class="explanation"></div>
+        </div>
+    </div>
+
+    <!-- Chapter 3 -->
+    <div id="ch3" class="chapter">
+        <h3>Chapter 3 - Data Handling</h3>
+
+        <div class="question-box">
+            <p><b>Which function is used for input in Python?</b></p>
+            <label><input type="radio" name="c3q1" onclick="checkAnswer(this,true,'input() is used to take input.')">
+                input()</label><br>
+            <label><input type="radio" name="c3q1" onclick="checkAnswer(this,false,'Correct answer is input().')">
+                print()</label><br>
+            <label><input type="radio" name="c3q1" onclick="checkAnswer(this,false,'Correct answer is input().')">
+                type()</label>
+            <div class="explanation"></div>
+        </div>
+    </div>
+
+    <!-- Chapter 4 -->
+    <div id="ch4" class="chapter">
+        <h3>Chapter 4 - Flow of Control</h3>
+        <div class="question-box">
+            <p><b>Which statement is used for decision making?</b></p>
+            <label><input type="radio" name="c4q1"
+                    onclick="checkAnswer(this,true,'if statement is used for decision making.')"> if</label><br>
+            <label><input type="radio" name="c4q1" onclick="checkAnswer(this,false,'Correct answer is if.')">
+                for</label><br>
+            <label><input type="radio" name="c4q1" onclick="checkAnswer(this,false,'Correct answer is if.')">
+                print</label>
+            <div class="explanation"></div>
+        </div>
+    </div>
+
+    <!-- Chapter 5 -->
+    <div id="ch5" class="chapter">
+        <h3>Chapter 5 - Functions</h3>
+        <div class="question-box">
+            <p><b>Keyword used to define function?</b></p>
+            <label><input type="radio" name="c5q1" onclick="checkAnswer(this,true,'def keyword is used.')">
+                def</label><br>
+            <label><input type="radio" name="c5q1" onclick="checkAnswer(this,false,'Correct answer is def.')">
+                function</label><br>
+            <label><input type="radio" name="c5q1" onclick="checkAnswer(this,false,'Correct answer is def.')">
+                define</label>
+            <div class="explanation"></div>
+        </div>
+    </div>
+
+    <!-- Chapter 6 -->
+    <div id="ch6" class="chapter">
+        <h3>Chapter 6 - Strings</h3>
+        <div class="question-box">
+            <p><b>Strings are enclosed in?</b></p>
+            <label><input type="radio" name="c6q1" onclick="checkAnswer(this,true,'Strings use quotes.')">
+                Quotes</label><br>
+            <label><input type="radio" name="c6q1" onclick="checkAnswer(this,false,'Correct answer is Quotes.')">
+                Brackets</label><br>
+            <label><input type="radio" name="c6q1" onclick="checkAnswer(this,false,'Correct answer is Quotes.')">
+                Curly braces</label>
+            <div class="explanation"></div>
+        </div>
+    </div>
+
+    <!-- Chapter 7 -->
+    <div id="ch7" class="chapter">
+        <h3>Chapter 7 - Lists</h3>
+        <div class="question-box">
+            <p><b>Lists are written inside?</b></p>
+            <label><input type="radio" name="c7q1" onclick="checkAnswer(this,true,'Lists use square brackets.')">
+                []</label><br>
+            <label><input type="radio" name="c7q1" onclick="checkAnswer(this,false,'Correct answer is [].')">
+                ()</label><br>
+            <label><input type="radio" name="c7q1" onclick="checkAnswer(this,false,'Correct answer is [].')">
+                {}</label>
+            <div class="explanation"></div>
+        </div>
+    </div>
+
+    <!-- Chapter 8 -->
+    <div id="ch8" class="chapter">
+        <h3>Chapter 8 - Tuples</h3>
+        <div class="question-box">
+            <p><b>Tuples are enclosed in?</b></p>
+            <label><input type="radio" name="c8q1" onclick="checkAnswer(this,true,'Tuples use parentheses.')">
+                ()</label><br>
+            <label><input type="radio" name="c8q1" onclick="checkAnswer(this,false,'Correct answer is ().')">
+                []</label><br>
+            <label><input type="radio" name="c8q1" onclick="checkAnswer(this,false,'Correct answer is ().')">
+                {}</label>
+            <div class="explanation"></div>
+        </div>
+    </div>
+
+    <!-- Chapter 9 -->
+    <div id="ch9" class="chapter">
+        <h3>Chapter 9 - Dictionaries</h3>
+        <div class="question-box">
+            <p><b>Dictionaries use which brackets?</b></p>
+            <label><input type="radio" name="c9q1" onclick="checkAnswer(this,true,'Dictionaries use curly braces.')">
+                {}</label><br>
+            <label><input type="radio" name="c9q1" onclick="checkAnswer(this,false,'Correct answer is {}.')">
+                []</label><br>
+            <label><input type="radio" name="c9q1" onclick="checkAnswer(this,false,'Correct answer is {}.')">
+                ()</label>
+            <div class="explanation"></div>
+        </div>
+    </div>
+
+    <!-- Chapter 10 -->
+    <div id="ch10" class="chapter">
+        <h3>Chapter 10 - Files</h3>
+        <div class="question-box">
+            <p><b>Function to open file?</b></p>
+            <label><input type="radio" name="c10q1" onclick="checkAnswer(this,true,'open() is used to open files.')">
+                open()</label><br>
+            <label><input type="radio" name="c10q1" onclick="checkAnswer(this,false,'Correct answer is open().')">
+                file()</label><br>
+            <label><input type="radio" name="c10q1" onclick="checkAnswer(this,false,'Correct answer is open().')">
+                read()</label>
+            <div class="explanation"></div>
+        </div>
+    </div>
+
+    <!-- Chapter 11 -->
+    <div id="ch11" class="chapter">
+        <h3>Chapter 11 - Cyber Safety</h3>
+        <div class="question-box">
+            <p><b>Strong password should contain?</b></p>
+            <label><input type="radio" name="c11q1"
+                    onclick="checkAnswer(this,true,'Strong password uses letters, numbers & symbols.')"> Letters,
+                numbers & symbols</label><br>
+            <label><input type="radio" name="c11q1"
+                    onclick="checkAnswer(this,false,'Correct answer is letters, numbers & symbols.')"> Only
+                numbers</label><br>
+            <label><input type="radio" name="c11q1"
+                    onclick="checkAnswer(this,false,'Correct answer is letters, numbers & symbols.')"> Only
+                name</label>
+            <div class="explanation"></div>
+        </div>
+    </div>
+
+    <script>
+        function showChapter(id) {
+            let chapters = document.querySelectorAll('.chapter');
+            chapters.forEach(ch => ch.style.display = "none");
+            document.getElementById(id).style.display = "block";
+        }
+
+        function checkAnswer(element, isCorrect, text) {
+            let box = element.closest('.question-box');
+            let explanation = box.querySelector('.explanation');
+
+            if (isCorrect) {
+                explanation.innerHTML = "✅ Correct! " + text;
+                explanation.style.color = "green";
+            } else {
+                explanation.innerHTML = "❌ Wrong! " + text;
+                explanation.style.color = "red";
+            }
+        }
+
+        document.getElementById("ch1").style.display = "block";
+    </script>
+
+</body>
+
+</html>
