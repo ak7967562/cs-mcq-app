@@ -91,3 +91,7 @@ git push origin main
 
 For har refresh 
 chrome/Firefox: ctrl+shift+R
+if error showing when push two file readme.md and index.html 
+git add index.html
+git commit -m "Removed merge conflict markers from index.html"
+git push origin main
