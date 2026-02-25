@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html>
+<<<<<<< HEAD
 
 <head>
     <title>Class 11 NCERT Computer Science MCQ</title>
@@ -65,10 +66,77 @@
             font-weight: bold;
         }
     </style>
+=======
+<head>
+<title>Class 11 NCERT Computer Science MCQ</title>
+
+<style>
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+    margin:0;
+}
+
+.header{
+    background:#008CBA;
+    color:white;
+    text-align:center;
+    padding:15px;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.navbar{
+    background:#333;
+    padding:10px;
+    text-align:center;
+ position: sticky;   /* 👈 BEST OPTION */
+    top: 0;             /* 👈 Scroll ke baad upar chipak jayega */
+    z-index: 1000;
+}
+
+.navbar button{
+    background:#555;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    margin:4px;
+    cursor:pointer;
+    border-radius:5px;
+    font-size:12px;
+}
+
+.navbar button:hover{
+    background:#008CBA;
+}
+
+.chapter{
+    display:none;
+    padding:20px;
+}
+
+.question-box{
+    background:white;
+    padding: 15px;
+    margin-bottom:20px;
+    border-radius:8px;
+}
+
+.option{
+    margin:8px 0;
+}
+
+.explanation{
+    margin-top:10px;
+    font-weight:bold;
+}
+</style>
+>>>>>>> origin/main
 </head>
 
 <body>
 
+<<<<<<< HEAD
     <div class="header">
         Class 11 NCERT Computer Science - MCQ Test
     </div>
@@ -1969,4 +2037,501 @@
 
 </body>
 
+=======
+<div class="header">
+Class 11 NCERT Computer Science - MCQ Test
+</div>
+
+<div class="navbar">
+<button onclick="showChapter('ch1')">Chapter 1</button>
+<button onclick="showChapter('ch2')">Chapter 2</button>
+<button onclick="showChapter('ch3')">Chapter 3</button>
+<button onclick="showChapter('ch4')">Chapter 4</button>
+<button onclick="showChapter('ch5')">Chapter 5</button>
+<button onclick="showChapter('ch6')">Chapter 6</button>
+<button onclick="showChapter('ch7')">Chapter 7</button>
+<button onclick="showChapter('ch8')">Chapter 8</button>
+<button onclick="showChapter('ch9')">Chapter 9</button>
+<button onclick="showChapter('ch10')">Chapter 10</button>
+<button onclick="showChapter('ch11')">Chapter 11</button>
+</div>
+
+<!-- ================= CHAPTER TEMPLATE ================= -->
+
+<!-- Chapter 1 -->
+<div id="ch1" class="chapter">
+<h3>Chapter 1 - Computer System</h3>
+
+<div class="question-box">
+<p><b>Computer is a/an ______ device.</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Computer is an electronic device.')"> Electronic</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Correct answer is Electronic.')"> Mechanical</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Correct answer is Electronic.')"> Manual</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Correct answer is Electronic.')"> Electrostatic</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>A computer system consists of:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'A computer system works using both hardware (physical parts) and software (programs).')"> Only hardware</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'A computer system works using both hardware (physical parts) and software (programs).')"> Only software</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'A computer system works using both hardware (physical parts) and software (programs).')"> Hardware and software</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'A computer system works using both hardware (physical parts) and software (programs).')"> Internet only</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>The physical components of a computer are called:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Hardware includes keyboard, monitor, CPU, mouse, etc.')"> Software</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Hardware includes keyboard, monitor, CPU, mouse, etc.')"> Hardware</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Hardware includes keyboard, monitor, CPU, mouse, etc.')"> Firmware</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Hardware includes keyboard, monitor, CPU, mouse, etc.')"> Malware</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>CPU consists of:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'CPU has ALU (Arithmetic Logic Unit) and CU (Control Unit).')"> ALU and CU</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'CPU has ALU (Arithmetic Logic Unit) and CU (Control Unit).')"> RAM and ROM</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'CPU has ALU (Arithmetic Logic Unit) and CU (Control Unit).')"> Mouse and Keyboard</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'CPU has ALU (Arithmetic Logic Unit) and CU (Control Unit).')"> Scanner and Printer</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Which of the following is a volatile memory?</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'RAM')"> ROM</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'RAM')"> Hard Disk</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'RAM')"> RAM</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'RAM')"> CD</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>1 Kilobyte equals:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Computer is an electronic device.')"> 1000 bytes</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Correct answer is Electronic.')"> 1024 bytes</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Correct answer is Electronic.')"> 100 bytes</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Correct answer is Electronic.')"> 8 bytes</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Which number system uses only 0 and 1?</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Binary')"> Decimal</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Binary')"> Binary</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Binary')"> Octal</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Binary')"> Hexadecimal</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>The full form of ALU is:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Arithmetic Logic Unit')"> Arithmetic Logic Unit</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Arithmetic Logic Unit')"> Array Logic Unit</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Arithmetic Logic Unit')"> Arithmetic Linear Unit</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Arithmetic Logic Unit')"> Automatic Logic Unit</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Which device is used to provide hard copy?</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Printer')"> Monitor</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Printer')"> Printer</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Printer')"> Scanner</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Printer')"> Speaker</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Which of the following is an input device?</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Keyboard')"> Plotter</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Keyboard')"> Keyboard</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Keyboard')"> Speaker</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Keyboard')"> Monitor</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Which memory is non-volatile?</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'ROM')"> RAM</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ROM')"> Cache</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ROM')"> ROM</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ROM')"> Register</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Octal number system has base:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'8')"> 2</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'8')"> 8</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'8')"> 10</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'8')"> 16</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Example of system software:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Windows')"> MS Word</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Windows')"> Python</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Windows')"> Windows</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Windows')"> Excel</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Which unit performs calculations?</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ALU (Arithmetic Logic Unit) performs arithmetic and logical operations.')"> CU</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'ALU (Arithmetic Logic Unit) performs arithmetic and logical operations.')"> ALU</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ALU (Arithmetic Logic Unit) performs arithmetic and logical operations.')"> RAM</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ALU (Arithmetic Logic Unit) performs arithmetic and logical operations.')"> ROM</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Which unit controls all operations?</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Control Unit (CU) directs all activities.')"> ALU</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Control Unit (CU) directs all activities.')"> CU</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Control Unit (CU) directs all activities.')"> RAM</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Control Unit (CU) directs all activities.')"> Hard Disk</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Which is an output device?</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Monitor displays output.')"> Mouse</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Monitor displays output.')"> Scanner</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Monitor displays output.')"> Monitor</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Monitor displays output.')"> Keyboard</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>ROM is:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ROM stores permanent instructions.')"> Volatile</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ROM stores permanent instructions.')"> Temporary</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'ROM stores permanent instructions.')"> Permanent</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ROM stores permanent instructions.')"> Input device</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>1 Byte =</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'1 byte equals 8 bits.')"> 4 bits</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'1 byte equals 8 bits.')"> 8 bits</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'1 byte equals 8 bits.')"> 16 bits</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'1 byte equals 8 bits.')"> 2 bits</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Example of secondary memory:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Hard disk stores data permanently.')"> RAM</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Hard disk stores data permanently.')"> ROM</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Hard disk stores data permanently.')"> Hard Disk</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Hard disk stores data permanently.')"> Cache</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>IPO cycle stands for:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Computer works on Input → Process → Output cycle.')"> Input-Process-Output</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Computer works on Input → Process → Output cycle.')"> Input-Program-Output</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Computer works on Input → Process → Output cycle.')"> Internal-Process-Output</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Computer works on Input → Process → Output cycle.')"> Input-Print-Output</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>The smallest unit of data is:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Bit is the smallest unit (0 or 1).')"> Byte</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Bit is the smallest unit (0 or 1).')"> Bit</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Bit is the smallest unit (0 or 1).')"> KB</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Bit is the smallest unit (0 or 1).')"> MB</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Which device is used to print output?</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Printer produces hard copy.')"> Monitor</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Printer produces hard copy.')"> Printer</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Printer produces hard copy.')"> Mouse</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Printer produces hard copy.')"> Scanner</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Which is not an input device?</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Speaker is output device.')"> Keyboard</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Speaker is output device.')"> Mouse</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Speaker is output device.')"> Scanner</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Speaker is output device.')"> Speaker</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Which memory is fastest?</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Cache memory is the fastest memory.')"> Hard Disk</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Cache memory is the fastest memory.')"> RAM</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Cache memory is the fastest memory.')"> Cache</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Cache memory is the fastest memory.')"> CD</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Full form of ROM:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'ASCII stands for American Standard Code for Information Interchange. It is a character')"> American Standard Code for Information Interchange</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ASCII stands for American Standard Code for Information Interchange. It is a character')"> American Scientific Code for Internet Information</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ASCII stands for American Standard Code for Information Interchange. It is a character')"> Automatic Standard Code for Information Interchange</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ASCII stands for American Standard Code for Information Interchange. It is a character')"> Advanced System Code for Information</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>ASCII stands for:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Computer is an electronic device.')"> 1000 bytes</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Correct answer is Electronic.')"> 1024 bytes</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Correct answer is Electronic.')"> 100 bytes</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Correct answer is Electronic.')"> 8 bytes</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>ASCII is used to represent:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ASCII represents letters (A–Z, a–z), digits (0–9), punctuation marks, and control characters.')"> Images</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'ASCII represents letters (A–Z, a–z), digits (0–9), punctuation marks, and control characters.')"> Characters and symbols</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ASCII represents letters (A–Z, a–z), digits (0–9), punctuation marks, and control characters.')"> Videos</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ASCII represents letters (A–Z, a–z), digits (0–9), punctuation marks, and control characters.')"> Hardware components</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Standard ASCII uses how many bits?</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Standard ASCII uses 7 bits to represent 128 different characters (0–127).')"> 6 bits</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'Standard ASCII uses 7 bits to represent 128 different characters (0–127).')"> 7 bits</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Standard ASCII uses 7 bits to represent 128 different characters (0–127).')"> 8 bits</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'Standard ASCII uses 7 bits to represent 128 different characters (0–127).')"> 16 bits</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>How many characters can be represented in standard ASCII?</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'128')"> 64</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'128')"> 128</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'128')"> 256</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'128')"> 512</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>The ASCII value of capital letter ‘A’ is:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'65')"> 60</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'65')"> 62</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'65')"> 65</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'65')"> 97</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Binary code of 65</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'1000001')"> 1000001</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'1000001')"> 10010100</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'1000001')"> 1010101</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'1000001')"> 8 bytes</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>ISCII stands for:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ISCII stands for Indian Script Code for Information Interchange. It was developed to represent')"> Indian Standard Code for Internet Information</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'ISCII stands for Indian Script Code for Information Interchange. It was developed to represent')"> Indian Script Code for Information Interchange</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ISCII stands for Indian Script Code for Information Interchange. It was developed to represent')"> International Script Code for Indian Information</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ISCII stands for Indian Script Code for Information Interchange. It was developed to represent')"> Indian System Code for Internal Information</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>ISCII was developed in:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ISCII was developed in 1988 by the Bureau of Indian Standards (BIS).')"> 1960</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ISCII was developed in 1988 by the Bureau of Indian Standards (BIS).')"> 1975</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'ISCII was developed in 1988 by the Bureau of Indian Standards (BIS).')"> 1988</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ISCII was developed in 1988 by the Bureau of Indian Standards (BIS).')"> 2005</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>ISCII is used to represent:</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ISCII supports multiple Indian scripts such as Devanagari, Tamil, Telugu, Bengali, etc.')"> Only English language</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ISCII supports multiple Indian scripts such as Devanagari, Tamil, Telugu, Bengali, etc.')"> Only Hindi language</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'ISCII supports multiple Indian scripts such as Devanagari, Tamil, Telugu, Bengali, etc.')"> Indian languages like Hindi, Tamil, Bengali, etc.</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ISCII supports multiple Indian scripts such as Devanagari, Tamil, Telugu, Bengali, etc.')"> Only programming languages</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>ISCII is based on which character coding system?</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ISCII is an 8-bit coding system based on ASCII, with additional characters for Indian scripts.')"> Unicode</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'ISCII is an 8-bit coding system based on ASCII, with additional characters for Indian scripts.')"> ASCII</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ISCII is an 8-bit coding system based on ASCII, with additional characters for Indian scripts.')"> EBCDIC</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ISCII is an 8-bit coding system based on ASCII, with additional characters for Indian scripts.')"> Hexadecimal code</label>
+<div class="explanation"></div>
+</div>
+
+<div class="question-box">
+<p><b>Which organization developed ISCII?</b></p>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ISCII was standardized by the Bureau of Indian Standards (BIS) in India.')"> UNESCO</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ISCII was standardized by the Bureau of Indian Standards (BIS) in India.')"> ISO</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,true,'ISCII was standardized by the Bureau of Indian Standards (BIS) in India.')"> Bureau of Indian Standards (BIS)</label><br>
+<label><input type="radio" name="c1q1" onclick="checkAnswer(this,false,'ISCII was standardized by the Bureau of Indian Standards (BIS) in India.')"> Microsoft</label>
+<div class="explanation"></div>
+</div>
+</div>
+
+<!-- Chapter 2 -->
+<div id="ch2" class="chapter">
+<h3>Chapter 2 - Python Basics</h3>
+
+<div class="question-box">
+<p><b>Python is a ______ language.</b></p>
+<label><input type="radio" name="c2q1" onclick="checkAnswer(this,true,'Python is High Level language.')"> High Level</label><br>
+<label><input type="radio" name="c2q1" onclick="checkAnswer(this,false,'Correct answer is High Level.')"> Low Level</label><br>
+<label><input type="radio" name="c2q1" onclick="checkAnswer(this,false,'Correct answer is High Level.')"> Machine</label>
+<div class="explanation"></div>
+</div>
+</div>
+
+<!-- Chapter 3 -->
+<div id="ch3" class="chapter">
+<h3>Chapter 3 - Data Handling</h3>
+
+<div class="question-box">
+<p><b>Which function is used for input in Python?</b></p>
+<label><input type="radio" name="c3q1" onclick="checkAnswer(this,true,'input() is used to take input.')"> input()</label><br>
+<label><input type="radio" name="c3q1" onclick="checkAnswer(this,false,'Correct answer is input().')"> print()</label><br>
+<label><input type="radio" name="c3q1" onclick="checkAnswer(this,false,'Correct answer is input().')"> type()</label>
+<div class="explanation"></div>
+</div>
+</div>
+
+<!-- Chapter 4 -->
+<div id="ch4" class="chapter">
+<h3>Chapter 4 - Flow of Control</h3>
+<div class="question-box">
+<p><b>Which statement is used for decision making?</b></p>
+<label><input type="radio" name="c4q1" onclick="checkAnswer(this,true,'if statement is used for decision making.')"> if</label><br>
+<label><input type="radio" name="c4q1" onclick="checkAnswer(this,false,'Correct answer is if.')"> for</label><br>
+<label><input type="radio" name="c4q1" onclick="checkAnswer(this,false,'Correct answer is if.')"> print</label>
+<div class="explanation"></div>
+</div>
+</div>
+
+<!-- Chapter 5 -->
+<div id="ch5" class="chapter">
+<h3>Chapter 5 - Functions</h3>
+<div class="question-box">
+<p><b>Keyword used to define function?</b></p>
+<label><input type="radio" name="c5q1" onclick="checkAnswer(this,true,'def keyword is used.')"> def</label><br>
+<label><input type="radio" name="c5q1" onclick="checkAnswer(this,false,'Correct answer is def.')"> function</label><br>
+<label><input type="radio" name="c5q1" onclick="checkAnswer(this,false,'Correct answer is def.')"> define</label>
+<div class="explanation"></div>
+</div>
+</div>
+
+<!-- Chapter 6 -->
+<div id="ch6" class="chapter">
+<h3>Chapter 6 - Strings</h3>
+<div class="question-box">
+<p><b>Strings are enclosed in?</b></p>
+<label><input type="radio" name="c6q1" onclick="checkAnswer(this,true,'Strings use quotes.')"> Quotes</label><br>
+<label><input type="radio" name="c6q1" onclick="checkAnswer(this,false,'Correct answer is Quotes.')"> Brackets</label><br>
+<label><input type="radio" name="c6q1" onclick="checkAnswer(this,false,'Correct answer is Quotes.')"> Curly braces</label>
+<div class="explanation"></div>
+</div>
+</div>
+
+<!-- Chapter 7 -->
+<div id="ch7" class="chapter">
+<h3>Chapter 7 - Lists</h3>
+<div class="question-box">
+<p><b>Lists are written inside?</b></p>
+<label><input type="radio" name="c7q1" onclick="checkAnswer(this,true,'Lists use square brackets.')"> []</label><br>
+<label><input type="radio" name="c7q1" onclick="checkAnswer(this,false,'Correct answer is [].')"> ()</label><br>
+<label><input type="radio" name="c7q1" onclick="checkAnswer(this,false,'Correct answer is [].')"> {}</label>
+<div class="explanation"></div>
+</div>
+</div>
+
+<!-- Chapter 8 -->
+<div id="ch8" class="chapter">
+<h3>Chapter 8 - Tuples</h3>
+<div class="question-box">
+<p><b>Tuples are enclosed in?</b></p>
+<label><input type="radio" name="c8q1" onclick="checkAnswer(this,true,'Tuples use parentheses.')"> ()</label><br>
+<label><input type="radio" name="c8q1" onclick="checkAnswer(this,false,'Correct answer is ().')"> []</label><br>
+<label><input type="radio" name="c8q1" onclick="checkAnswer(this,false,'Correct answer is ().')"> {}</label>
+<div class="explanation"></div>
+</div>
+</div>
+
+<!-- Chapter 9 -->
+<div id="ch9" class="chapter">
+<h3>Chapter 9 - Dictionaries</h3>
+<div class="question-box">
+<p><b>Dictionaries use which brackets?</b></p>
+<label><input type="radio" name="c9q1" onclick="checkAnswer(this,true,'Dictionaries use curly braces.')"> {}</label><br>
+<label><input type="radio" name="c9q1" onclick="checkAnswer(this,false,'Correct answer is {}.')"> []</label><br>
+<label><input type="radio" name="c9q1" onclick="checkAnswer(this,false,'Correct answer is {}.')"> ()</label>
+<div class="explanation"></div>
+</div>
+</div>
+
+<!-- Chapter 10 -->
+<div id="ch10" class="chapter">
+<h3>Chapter 10 - Files</h3>
+<div class="question-box">
+<p><b>Function to open file?</b></p>
+<label><input type="radio" name="c10q1" onclick="checkAnswer(this,true,'open() is used to open files.')"> open()</label><br>
+<label><input type="radio" name="c10q1" onclick="checkAnswer(this,false,'Correct answer is open().')"> file()</label><br>
+<label><input type="radio" name="c10q1" onclick="checkAnswer(this,false,'Correct answer is open().')"> read()</label>
+<div class="explanation"></div>
+</div>
+</div>
+
+<!-- Chapter 11 -->
+<div id="ch11" class="chapter">
+<h3>Chapter 11 - Cyber Safety</h3>
+<div class="question-box">
+<p><b>Strong password should contain?</b></p>
+<label><input type="radio" name="c11q1" onclick="checkAnswer(this,true,'Strong password uses letters, numbers & symbols.')"> Letters, numbers & symbols</label><br>
+<label><input type="radio" name="c11q1" onclick="checkAnswer(this,false,'Correct answer is letters, numbers & symbols.')"> Only numbers</label><br>
+<label><input type="radio" name="c11q1" onclick="checkAnswer(this,false,'Correct answer is letters, numbers & symbols.')"> Only name</label>
+<div class="explanation"></div>
+</div>
+</div>
+
+<script>
+function showChapter(id){
+    let chapters = document.querySelectorAll('.chapter');
+    chapters.forEach(ch => ch.style.display="none");
+    document.getElementById(id).style.display="block";
+}
+
+function checkAnswer(element,isCorrect,text){
+    let box = element.closest('.question-box');
+    let explanation = box.querySelector('.explanation');
+
+    if(isCorrect){
+        explanation.innerHTML="✅ Correct! "+text;
+        explanation.style.color="green";
+    }else{
+        explanation.innerHTML="❌ Wrong! "+text;
+        explanation.style.color="red";
+    }
+}
+
+document.getElementById("ch1").style.display="block";
+</script>
+
+</body>
+>>>>>>> origin/main
 </html>

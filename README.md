@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 📘 Class 11 NCERT Computer Science – MCQ Test Web App
 
 This is a simple interactive web-based MCQ (Multiple Choice Question) test application designed for Class 11 NCERT Computer Science students.
@@ -127,3 +128,7 @@ Developed for educational purposes.
 📜 License
 
 This project is free to use for educational purposes.
+=======
+# cs-mcq-app
+Class 11 Computer Science MCQ app
+>>>>>>> origin/main
